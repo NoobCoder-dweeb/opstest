@@ -7,7 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class OpstestApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(OpstestApplication.class, args);
+        SpringApplication.run(OpstestApplication.class,  args);
     }
 
 }
